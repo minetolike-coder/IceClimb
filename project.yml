@@ -1,0 +1,26 @@
+name: IceClimb
+options:
+  bundleIdPrefix: com.iceclimb
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  IceClimb:
+    type: application
+    platform: iOS
+    sources:
+      - path: IceClimb
+        excludes:
+          - "**/*.md"
+    info:
+      path: IceClimb/Resources/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.iceclimb.game
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_FILE: IceClimb/Resources/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        ENABLE_BITCODE: NO
